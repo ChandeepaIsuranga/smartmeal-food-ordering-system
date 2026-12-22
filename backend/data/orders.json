@@ -1,0 +1,216 @@
+[
+  {
+    "_id": "664000000000000000000001",
+    "orderNumber": "LB-20261028-1001",
+    "customer": "661000000000000000000001",
+    "customerDetails": {
+      "name": "Sendanayaka Chamath (Student Customer)",
+      "email": "customer@lankabite.lk",
+      "phone": "+94 77 123 4567"
+    },
+    "orderType": "Delivery",
+    "deliveryAddress": {
+      "street": "No. 42, Galle Road, Kollupitiya",
+      "city": "Colombo 03",
+      "postalCode": "00300",
+      "instructions": "Apartment 4B, ring bell twice"
+    },
+    "items": [
+      {
+        "menuItem": "663000000000000000000001",
+        "name": "LankaBite Signature Chicken Lamprais",
+        "price": 1850,
+        "quantity": 2,
+        "itemTotal": 3700,
+        "specialInstructions": "Please pack extra chili paste on the side."
+      },
+      {
+        "menuItem": "663000000000000000000009",
+        "name": "Royal Colombo Falooda",
+        "price": 850,
+        "quantity": 2,
+        "itemTotal": 1700,
+        "specialInstructions": "Less sweet rose syrup please."
+      }
+    ],
+    "pricing": {
+      "subtotal": 5400,
+      "deliveryFee": 350,
+      "tax": 108,
+      "totalAmount": 5858
+    },
+    "status": "Out for Delivery",
+    "paymentMethod": "Credit/Debit Card",
+    "paymentStatus": "Successful",
+    "specialNotes": "Deliver before 2:00 PM if possible.",
+    "estimatedPrepTimeMinutes": 25,
+    "statusHistory": [
+      {
+        "status": "Order Received",
+        "changedAt": "2026-11-25T02:40:27.084Z",
+        "changedBy": "Sendanayaka Chamath",
+        "note": "Order placed by customer via web portal."
+      },
+      {
+        "status": "Preparing",
+        "changedAt": "2026-11-25T03:00:27.084Z",
+        "changedBy": "Chef Bandara",
+        "note": "Kitchen started preparation."
+      },
+      {
+        "status": "Ready for Delivery",
+        "changedAt": "2026-11-25T03:20:27.084Z",
+        "changedBy": "Chef Bandara",
+        "note": "Food packed in heat-insulated bag."
+      },
+      {
+        "status": "Out for Delivery",
+        "changedAt": "2026-11-25T03:30:27.084Z",
+        "changedBy": "Kasun Fernando",
+        "note": "Driver has picked up order and en route."
+      }
+    ],
+    "refundStatus": "Not Applicable",
+    "refundAmount": 0,
+    "createdAt": "2026-11-25T02:40:27.084Z",
+    "updatedAt": "2026-11-25T03:30:27.084Z"
+  },
+  {
+    "_id": "664000000000000000000002",
+    "orderNumber": "LB-20261028-1002",
+    "customer": "661000000000000000000001",
+    "customerDetails": {
+      "name": "Sendanayaka Chamath (Student Customer)",
+      "email": "customer@lankabite.lk",
+      "phone": "+94 77 123 4567"
+    },
+    "orderType": "Pickup",
+    "deliveryAddress": {
+      "street": "LankaBite Flagship Restaurant, Galle Face",
+      "city": "Colombo 01",
+      "postalCode": "00100",
+      "instructions": "Direct Counter Pickup"
+    },
+    "items": [
+      {
+        "menuItem": "663000000000000000000004",
+        "name": "Triple Cheese Chicken Kottu Roti",
+        "price": 1750,
+        "quantity": 1,
+        "itemTotal": 1750,
+        "specialInstructions": "Make it extra spicy!"
+      },
+      {
+        "menuItem": "663000000000000000000011",
+        "name": "Authentic Jaggery Cashew Watalappan",
+        "price": 750,
+        "quantity": 1,
+        "itemTotal": 750,
+        "specialInstructions": ""
+      }
+    ],
+    "pricing": {
+      "subtotal": 2500,
+      "deliveryFee": 0,
+      "tax": 50,
+      "totalAmount": 2550
+    },
+    "status": "Preparing",
+    "paymentMethod": "Cash on Delivery",
+    "paymentStatus": "Pending",
+    "specialNotes": "Customer will collect directly at counter.",
+    "estimatedPrepTimeMinutes": 20,
+    "statusHistory": [
+      {
+        "status": "Order Received",
+        "changedAt": "2026-11-25T03:15:27.084Z",
+        "changedBy": "Sendanayaka Chamath",
+        "note": "Pickup order created."
+      },
+      {
+        "status": "Preparing",
+        "changedAt": "2026-11-25T03:27:07.084Z",
+        "changedBy": "Chef Bandara",
+        "note": "Roti on griddle."
+      }
+    ],
+    "refundStatus": "Not Applicable",
+    "refundAmount": 0,
+    "createdAt": "2026-11-25T03:15:27.084Z",
+    "updatedAt": "2026-11-25T03:27:07.084Z"
+  },
+  {
+    "_id": "664000000000000000000003",
+    "orderNumber": "LB-20261028-1003",
+    "customer": "661000000000000000000001",
+    "customerDetails": {
+      "name": "Sendanayaka Chamath (Student Customer)",
+      "email": "customer@lankabite.lk",
+      "phone": "+94 77 123 4567"
+    },
+    "orderType": "Delivery",
+    "deliveryAddress": {
+      "street": "No. 42, Galle Road, Kollupitiya",
+      "city": "Colombo 03",
+      "postalCode": "00300",
+      "instructions": "Apartment 4B"
+    },
+    "items": [
+      {
+        "menuItem": "663000000000000000000002",
+        "name": "Hyderabadi Mutton Biryani",
+        "price": 2450,
+        "quantity": 1,
+        "itemTotal": 2450,
+        "specialInstructions": ""
+      }
+    ],
+    "pricing": {
+      "subtotal": 2450,
+      "deliveryFee": 350,
+      "tax": 49,
+      "totalAmount": 2849
+    },
+    "status": "Delivered",
+    "paymentMethod": "Digital Wallet",
+    "paymentStatus": "Successful",
+    "specialNotes": "Leave with security if not reachable.",
+    "estimatedPrepTimeMinutes": 25,
+    "statusHistory": [
+      {
+        "status": "Order Received",
+        "changedAt": "2026-11-25T01:40:27.084Z",
+        "changedBy": "Sendanayaka Chamath",
+        "note": "Order placed."
+      },
+      {
+        "status": "Preparing",
+        "changedAt": "2026-11-25T02:00:27.084Z",
+        "changedBy": "Chef Bandara",
+        "note": "In kitchen."
+      },
+      {
+        "status": "Ready for Delivery",
+        "changedAt": "2026-11-25T02:20:27.084Z",
+        "changedBy": "Chef Bandara",
+        "note": "Ready for dispatch."
+      },
+      {
+        "status": "Out for Delivery",
+        "changedAt": "2026-11-25T02:40:27.084Z",
+        "changedBy": "Kasun Fernando",
+        "note": "Driver departed."
+      },
+      {
+        "status": "Delivered",
+        "changedAt": "2026-11-25T03:10:27.084Z",
+        "changedBy": "Kasun Fernando",
+        "note": "Delivered to recipient successfully."
+      }
+    ],
+    "refundStatus": "Not Applicable",
+    "refundAmount": 0,
+    "createdAt": "2026-11-25T01:40:27.084Z",
+    "updatedAt": "2026-11-25T03:10:27.084Z"
+  }
+]

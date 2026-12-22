@@ -1,0 +1,242 @@
+[
+  {
+    "_id": "663000000000000000000001",
+    "name": "LankaBite Signature Chicken Lamprais",
+    "category": "662000000000000000000001",
+    "description": "Traditional Dutch Burgher recipe cooked in banana leaf with samba rice, seeni sambol, ash plantain, blachan, frikkadels, and boiled fried egg.",
+    "price": 1850,
+    "imageUrl": "/images/menu/lamprais.jpg",
+    "portionSize": "Regular (Serves 1)",
+    "ingredients": [
+      "Samba Rice",
+      "Chicken Curry",
+      "Seeni Sambol",
+      "Frikkadels",
+      "Ash Plantain",
+      "Banana Leaf"
+    ],
+    "preparationTimeMinutes": 20,
+    "isAvailable": true,
+    "isPopular": true,
+    "spicinessLevel": "Medium"
+  },
+  {
+    "_id": "663000000000000000000002",
+    "name": "Hyderabadi Mutton Biryani",
+    "category": "662000000000000000000001",
+    "description": "Long grain aged basmati rice cooked with tender mutton chunks, saffron milk, caramelized shallots, served with mint raita and spicy gravy.",
+    "price": 2450,
+    "imageUrl": "/images/menu/mutton-biryani.jpg",
+    "portionSize": "Large (Serves 1-2)",
+    "ingredients": [
+      "Basmati Rice",
+      "Tender Mutton",
+      "Saffron",
+      "Mint Raita",
+      "Boiled Egg",
+      "Roasted Cashews"
+    ],
+    "preparationTimeMinutes": 25,
+    "isAvailable": true,
+    "isPopular": true,
+    "spicinessLevel": "Spicy"
+  },
+  {
+    "_id": "663000000000000000000003",
+    "name": "Wok Wok Seafood Fried Rice",
+    "category": "662000000000000000000001",
+    "description": "Jasmine rice tossed on high heat with fresh Negombo prawns, tender calamari rings, egg ribbons, spring onions, and spicy chili paste.",
+    "price": 1950,
+    "imageUrl": "/images/menu/seafood-fried-rice.jpg",
+    "portionSize": "Regular (Serves 1-2)",
+    "ingredients": [
+      "Negombo Prawns",
+      "Calamari",
+      "Jasmine Rice",
+      "Chili Paste",
+      "Spring Onions"
+    ],
+    "preparationTimeMinutes": 18,
+    "isAvailable": true,
+    "isPopular": false,
+    "spicinessLevel": "Medium"
+  },
+  {
+    "_id": "663000000000000000000004",
+    "name": "Triple Cheese Chicken Kottu Roti",
+    "category": "662000000000000000000002",
+    "description": "Finely chopped Godamba roti scrambled with spicy roast chicken, mozzarella, cheddar cheese sauce, onions, and rich curry gravy.",
+    "price": 1750,
+    "imageUrl": "/images/menu/chicken-kottu.jpg",
+    "portionSize": "Regular (Serves 1)",
+    "ingredients": [
+      "Godamba Roti",
+      "Shredded Chicken",
+      "Mozzarella",
+      "Cheddar Sauce",
+      "Curry Gravy",
+      "Green Chilies"
+    ],
+    "preparationTimeMinutes": 15,
+    "isAvailable": true,
+    "isPopular": true,
+    "spicinessLevel": "Spicy"
+  },
+  {
+    "_id": "663000000000000000000005",
+    "name": "Roast Paan Crispy Beef Kottu",
+    "category": "662000000000000000000002",
+    "description": "Wood-fired crispy Sri Lankan roast bread diced and wok-fried with black pepper beef, leeks, carrots, egg, and spicy devil gravy.",
+    "price": 1890,
+    "imageUrl": "/images/menu/beef-kottu.jpg",
+    "portionSize": "Regular (Serves 1)",
+    "ingredients": [
+      "Crusty Roast Bread",
+      "Black Pepper Beef",
+      "Curry Leaves",
+      "Carrots",
+      "Leeks"
+    ],
+    "preparationTimeMinutes": 15,
+    "isAvailable": true,
+    "isPopular": false,
+    "spicinessLevel": "Extra Spicy"
+  },
+  {
+    "_id": "663000000000000000000006",
+    "name": "Egg & Veg String Hopper Kottu",
+    "category": "662000000000000000000002",
+    "description": "Delicate red rice string hoppers shredded and stir-fried with farm fresh eggs, bell peppers, fresh coconut milk gravy, and mild spices.",
+    "price": 1350,
+    "imageUrl": "/images/menu/string-hopper-kottu.jpg",
+    "portionSize": "Regular (Serves 1)",
+    "ingredients": [
+      "Red Rice String Hoppers",
+      "Farm Eggs",
+      "Bell Peppers",
+      "Coconut Milk Gravy"
+    ],
+    "preparationTimeMinutes": 15,
+    "isAvailable": true,
+    "isPopular": false,
+    "spicinessLevel": "Mild"
+  },
+  {
+    "_id": "663000000000000000000007",
+    "name": "Colombo Devil Crispy Chicken Burger",
+    "category": "662000000000000000000003",
+    "description": "Golden fried chicken breast fillet glazed in spicy Lankan kochchi chili sauce, crunchy pickled slaw, and mayo on a toasted brioche bun.",
+    "price": 1650,
+    "imageUrl": "/images/menu/devil-chicken-burger.jpg",
+    "portionSize": "Single Burger + Seasoned Wedges",
+    "ingredients": [
+      "Crispy Chicken Breast",
+      "Brioche Bun",
+      "Kochchi Mayo",
+      "Pickled Cabbage Slaw",
+      "Cheddar Slice"
+    ],
+    "preparationTimeMinutes": 15,
+    "isAvailable": true,
+    "isPopular": true,
+    "spicinessLevel": "Spicy"
+  },
+  {
+    "_id": "663000000000000000000008",
+    "name": "Black Angus Double Smash Burger",
+    "category": "662000000000000000000003",
+    "description": "Two smashed premium beef patties with melted Monterey Jack cheese, caramelized onions, smoked beef bacon, and signature secret sauce.",
+    "price": 2150,
+    "imageUrl": "/images/menu/double-smash-burger.jpg",
+    "portionSize": "Double Patty + French Fries",
+    "ingredients": [
+      "Angus Beef Patties",
+      "Brioche Bun",
+      "Jack Cheese",
+      "Smoked Beef Bacon",
+      "Caramelized Onions"
+    ],
+    "preparationTimeMinutes": 18,
+    "isAvailable": true,
+    "isPopular": false,
+    "spicinessLevel": "Mild"
+  },
+  {
+    "_id": "663000000000000000000009",
+    "name": "Royal Colombo Falooda",
+    "category": "662000000000000000000004",
+    "description": "Sweet rose syrup, cold fresh milk, basil kasakasa seeds, soft grass jelly, topped with creamy vanilla bean ice cream and roasted nuts.",
+    "price": 850,
+    "imageUrl": "/images/menu/royal-falooda.jpg",
+    "portionSize": "Tall Glass (400ml)",
+    "ingredients": [
+      "Rose Milk",
+      "Basil Seeds (Kasakasa)",
+      "Jelly",
+      "Vanilla Ice Cream",
+      "Cashews"
+    ],
+    "preparationTimeMinutes": 8,
+    "isAvailable": true,
+    "isPopular": true,
+    "spicinessLevel": "None"
+  },
+  {
+    "_id": "663000000000000000000010",
+    "name": "Freshly Plucked King Coconut Water",
+    "category": "662000000000000000000004",
+    "description": "Pure 100% natural chilled Thambili water with tender coconut flesh, rich in natural electrolytes.",
+    "price": 450,
+    "imageUrl": "/images/menu/king-coconut.jpg",
+    "portionSize": "Whole Chilled Shell / 350ml",
+    "ingredients": [
+      "Organic King Coconut Water",
+      "Tender Flesh"
+    ],
+    "preparationTimeMinutes": 5,
+    "isAvailable": true,
+    "isPopular": false,
+    "spicinessLevel": "None"
+  },
+  {
+    "_id": "663000000000000000000011",
+    "name": "Authentic Jaggery Cashew Watalappan",
+    "category": "662000000000000000000005",
+    "description": "Steamed coconut custard sweetened with pure Kitul jaggery, scented with freshly ground cardamom, nutmeg, and crunchy roasted cashews.",
+    "price": 750,
+    "imageUrl": "/images/menu/watalappan.jpg",
+    "portionSize": "Single Bowl (180g)",
+    "ingredients": [
+      "Pure Kitul Jaggery",
+      "Thick Coconut Milk",
+      "Eggs",
+      "Cardamom",
+      "Nutmeg",
+      "Roasted Cashews"
+    ],
+    "preparationTimeMinutes": 5,
+    "isAvailable": true,
+    "isPopular": true,
+    "spicinessLevel": "None"
+  },
+  {
+    "_id": "663000000000000000000012",
+    "name": "Belgian Molten Chocolate Lava Cake",
+    "category": "662000000000000000000005",
+    "description": "Warm dark chocolate sponge cake with a flowing molten Belgian chocolate center, dusted with icing sugar and wild berries.",
+    "price": 980,
+    "imageUrl": "/images/menu/chocolate-lava-cake.jpg",
+    "portionSize": "Serves 1",
+    "ingredients": [
+      "Belgian Dark Chocolate",
+      "Butter",
+      "Pastry Flour",
+      "Strawberries",
+      "Vanilla Essence"
+    ],
+    "preparationTimeMinutes": 12,
+    "isAvailable": true,
+    "isPopular": false,
+    "spicinessLevel": "None"
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "_id": "661000000000000000000001",
+    "name": "Isuranga Chandeepa (Student Customer)",
+    "email": "customer@lankabite.lk",
+    "password": "$2a$10$2SCJkkILMVUYbBNsr/5bzu.ABruOwYlMFJYIb7lsukNq5dkLcBCYG",
+    "phone": "+94 77 123 4567",
+    "role": "customer",
+    "isActive": true,
+    "savedAddresses": [
+      {
+        "_id": "661000000000000000000011",
+        "label": "Home",
+        "street": "No. 42, Galle Road, Kollupitiya",
+        "city": "Colombo 03",
+        "postalCode": "00300",
+        "instructions": "Apartment 4B, ring bell twice",
+        "isDefault": true
+      },
+      {
+        "_id": "661000000000000000000012",
+        "label": "SLIIT Malabe Campus",
+        "street": "New Kandy Road, Malabe",
+        "city": "Malabe",
+        "postalCode": "10115",
+        "instructions": "Deliver at Main Computing Faculty gate",
+        "isDefault": false
+      }
+    ],
+    "createdAt": "2026-02-15T09:00:00.000Z"
+  },
+  {
+    "_id": "661000000000000000000002",
+    "name": "Dinesh Perera (Restaurant Manager)",
+    "email": "admin@lankabite.lk",
+    "password": "$2a$10$u4PfR9lw4JaxcfZGVry83OgYpZtxPESm1nBuFje0oPD5PpO2rv2M6",
+    "phone": "+94 71 987 6543",
+    "role": "admin",
+    "isActive": true,
+    "savedAddresses": [],
+    "createdAt": "2026-01-10T08:00:00.000Z"
+  },
+  {
+    "_id": "661000000000000000000003",
+    "name": "Chef Bandara (Executive Kitchen Head)",
+    "email": "kitchen@lankabite.lk",
+    "password": "$2a$10$wNa/g.Xqzjf/tHIU1Vnj5OOZg92eyTnomV/vQT1A.t4GOc7sWPvmq",
+    "phone": "+94 76 112 2334",
+    "role": "kitchen",
+    "isActive": true,
+    "savedAddresses": [],
+    "createdAt": "2026-01-15T08:00:00.000Z"
+  },
+  {
+    "_id": "661000000000000000000004",
+    "name": "Kasun Fernando (Senior Delivery Partner)",
+    "email": "delivery@lankabite.lk",
+    "password": "$2a$10$Ut7B8VFM.Bvp4b7h3sTaGuvbhFTHjPF/rNgJ5WtJDlSC/gVBmjdu6",
+    "phone": "+94 78 554 4332",
+    "role": "delivery",
+    "isActive": true,
+    "savedAddresses": [],
+    "createdAt": "2026-02-01T08:00:00.000Z"
+  },
+  {
+    "_id": "661000000000000000000005",
+    "name": "Niluka Wickramasinghe (Finance & Accounts)",
+    "email": "finance@lankabite.lk",
+    "password": "$2a$10$8FVInH.7AvJTyOlhO364mOLKpyDqF3XEMDYM1y0iZ9bZZ8keuOdPW",
+    "role": "finance",
+    "phone": "+94 75 998 8776",
+    "isActive": true,
+    "savedAddresses": [],
+    "createdAt": "2026-01-20T08:00:00.000Z"
+  }
+]

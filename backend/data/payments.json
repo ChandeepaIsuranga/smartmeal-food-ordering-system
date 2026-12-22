@@ -1,0 +1,59 @@
+[
+  {
+    "_id": "666000000000000000000001",
+    "order": "664000000000000000000001",
+    "orderNumber": "LB-20261028-1001",
+    "transactionReference": "TXN-CARD-9921448",
+    "amount": 5858,
+    "paymentMethod": "Credit/Debit Card",
+    "status": "Successful",
+    "refundDetails": {
+      "refundTransactionId": null,
+      "amount": 0,
+      "reason": "",
+      "processedAt": null,
+      "processedBy": "",
+      "status": "None"
+    },
+    "paymentDate": "2026-11-25T02:40:27.084Z",
+    "createdAt": "2026-11-25T02:40:27.084Z"
+  },
+  {
+    "_id": "666000000000000000000002",
+    "order": "664000000000000000000002",
+    "orderNumber": "LB-20261028-1002",
+    "transactionReference": "TXN-COD-PENDING-1002",
+    "amount": 2550,
+    "paymentMethod": "Cash on Delivery",
+    "status": "Pending",
+    "refundDetails": {
+      "refundTransactionId": null,
+      "amount": 0,
+      "reason": "",
+      "processedAt": null,
+      "processedBy": "",
+      "status": "None"
+    },
+    "paymentDate": "2026-11-25T03:15:27.084Z",
+    "createdAt": "2026-11-25T03:15:27.084Z"
+  },
+  {
+    "_id": "666000000000000000000003",
+    "order": "664000000000000000000003",
+    "orderNumber": "LB-20261028-1003",
+    "transactionReference": "TXN-WAL-4712889",
+    "amount": 2849,
+    "paymentMethod": "Digital Wallet",
+    "status": "Successful",
+    "refundDetails": {
+      "refundTransactionId": null,
+      "amount": 0,
+      "reason": "",
+      "processedAt": null,
+      "processedBy": "",
+      "status": "None"
+    },
+    "paymentDate": "2026-11-25T01:40:27.084Z",
+    "createdAt": "2026-11-25T01:40:27.084Z"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "662000000000000000000001",
+    "name": "Rice & Biryani",
+    "slug": "rice-biryani",
+    "description": "Fragrant Basmati rice, authentic Sri Lankan Lamprais, and slow-cooked dum biryanis.",
+    "icon": "UtensilsCrossed",
+    "displayOrder": 1,
+    "isActive": true
+  },
+  {
+    "_id": "662000000000000000000002",
+    "name": "Kottu Specialties",
+    "slug": "kottu-specialties",
+    "description": "Iconic street style shredded roti infused with rich curries, melted cheese, and aromatic spices.",
+    "icon": "Flame",
+    "displayOrder": 2,
+    "isActive": true
+  },
+  {
+    "_id": "662000000000000000000003",
+    "name": "Burgers & Wraps",
+    "slug": "burgers-wraps",
+    "description": "Gourmet handcrafted burgers, crispy spiced patties, and freshly toasted tortilla wraps.",
+    "icon": "Sandwich",
+    "displayOrder": 3,
+    "isActive": true
+  },
+  {
+    "_id": "662000000000000000000004",
+    "name": "Drinks & Refreshers",
+    "slug": "drinks-refreshers",
+    "description": "Fresh tropical fruit juices, traditional Ceylon spiced teas, and ice-cold mocktails.",
+    "icon": "Coffee",
+    "displayOrder": 4,
+    "isActive": true
+  },
+  {
+    "_id": "662000000000000000000005",
+    "name": "Desserts & Sweets",
+    "slug": "desserts-sweets",
+    "description": "Traditional Sri Lankan jaggery watalappan, decadent chocolate lava cakes, and puddings.",
+    "icon": "Cake",
+    "displayOrder": 5,
+    "isActive": true
+  }
+]

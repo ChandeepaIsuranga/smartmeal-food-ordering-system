@@ -1,0 +1,46 @@
+[
+  {
+    "_id": "667000000000000000000001",
+    "action": "SYSTEM_INITIALIZATION",
+    "entityType": "System",
+    "entityId": "SYS-INIT",
+    "performedBy": "661000000000000000000002",
+    "performedByName": "Dinesh Perera (Restaurant Manager)",
+    "performedByRole": "admin",
+    "details": "System database initialized with core LankaBite categories, food items and staff accounts.",
+    "timestamp": "2026-11-24T03:40:27.084Z"
+  },
+  {
+    "_id": "667000000000000000000002",
+    "action": "ORDER_PLACED",
+    "entityType": "Order",
+    "entityId": "LB-20261028-1001",
+    "performedBy": "661000000000000000000001",
+    "performedByName": "Sendanayaka Chamath (Student Customer)",
+    "performedByRole": "customer",
+    "details": "Customer placed order with total LKR 5,858.00 via Credit/Debit Card.",
+    "timestamp": "2026-11-25T02:40:27.084Z"
+  },
+  {
+    "_id": "667000000000000000000003",
+    "action": "ORDER_STATUS_UPDATE",
+    "entityType": "Order",
+    "entityId": "LB-20261028-1001",
+    "performedBy": "661000000000000000000003",
+    "performedByName": "Chef Bandara",
+    "performedByRole": "kitchen",
+    "details": "Updated status from Order Received to Preparing.",
+    "timestamp": "2026-11-25T03:00:27.084Z"
+  },
+  {
+    "_id": "667000000000000000000004",
+    "action": "DELIVERY_DISPATCH",
+    "entityType": "Delivery",
+    "entityId": "LB-20261028-1001",
+    "performedBy": "661000000000000000000004",
+    "performedByName": "Kasun Fernando",
+    "performedByRole": "delivery",
+    "details": "Driver picked up parcel and marked delivery On The Way.",
+    "timestamp": "2026-11-25T03:30:27.084Z"
+  }
+]

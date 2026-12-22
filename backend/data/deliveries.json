@@ -1,0 +1,48 @@
+[
+  {
+    "_id": "665000000000000000000001",
+    "order": "664000000000000000000001",
+    "orderNumber": "LB-20261028-1001",
+    "assignedDriver": "661000000000000000000004",
+    "driverName": "Kasun Fernando (Senior Delivery Partner)",
+    "driverPhone": "+94 78 554 4332",
+    "customerName": "Sendanayaka Chamath (Student Customer)",
+    "customerPhone": "+94 77 123 4567",
+    "deliveryAddress": {
+      "street": "No. 42, Galle Road, Kollupitiya",
+      "city": "Colombo 03",
+      "postalCode": "00300",
+      "instructions": "Apartment 4B, ring bell twice"
+    },
+    "status": "On The Way",
+    "estimatedDeliveryMinutes": 20,
+    "deliveryNotes": "Navigating coastal highway traffic; approaching Kollupitiya junction.",
+    "assignedAt": "2026-11-25T03:20:27.084Z",
+    "pickedUpAt": "2026-11-25T03:30:27.084Z",
+    "deliveredAt": null,
+    "createdAt": "2026-11-25T03:20:27.084Z"
+  },
+  {
+    "_id": "665000000000000000000002",
+    "order": "664000000000000000000003",
+    "orderNumber": "LB-20261028-1003",
+    "assignedDriver": "661000000000000000000004",
+    "driverName": "Kasun Fernando (Senior Delivery Partner)",
+    "driverPhone": "+94 78 554 4332",
+    "customerName": "Sendanayaka Chamath (Student Customer)",
+    "customerPhone": "+94 77 123 4567",
+    "deliveryAddress": {
+      "street": "No. 42, Galle Road, Kollupitiya",
+      "city": "Colombo 03",
+      "postalCode": "00300",
+      "instructions": "Apartment 4B"
+    },
+    "status": "Delivered",
+    "estimatedDeliveryMinutes": 0,
+    "deliveryNotes": "Handed over directly to customer. Signed receipt confirmed.",
+    "assignedAt": "2026-11-25T02:20:27.084Z",
+    "pickedUpAt": "2026-11-25T02:40:27.084Z",
+    "deliveredAt": "2026-11-25T03:10:27.084Z",
+    "createdAt": "2026-11-25T02:20:27.084Z"
+  }
+]
